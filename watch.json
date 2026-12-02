@@ -1,0 +1,173 @@
+[
+ {
+  "id": "cmf140",
+  "status": "wait",
+  "line": "Wait. Not a good time to buy.",
+  "price": "₹5,999 listed on Flipkart (₹5,699 with a bank offer)",
+  "low": "Lowest seen ₹2,999 (PriceHistory.app) or ₹3,399 on 9 Sep 2025 (PriceBefore). The two trackers disagree.",
+  "checked": "2 Dec 2026",
+  "src": "Flipkart product page, read live 2 Dec 2026",
+  "src_url": "https://www.flipkart.com/cmf-nothing-140-w-power-gan-5-3-port-mobile-charger-detachable-cable/p/itm7848fbbd5bfd4",
+  "target": 3999,
+  "cond": "Flipkart price at or below ₹3,999",
+  "check": [
+   "flipkart (browser): src_url",
+   "web_fetch: https://pricehistoryapp.com/product/cmf-by-nothing-140-w-power-gan-5-a-3-port-mobile-charger-with-detachable-cable",
+   "web_fetch: https://www.pricebefore.com/cmf-140-w-power-gan-5-p1158759.html"
+  ]
+ },
+ {
+  "id": "a40",
+  "status": "wait",
+  "line": "Wait. Not a good time to buy.",
+  "price": "₹11,315 on Amazon.in per a price tracker, undated",
+  "low": "Lowest seen ₹8,776 (pricehistory.app, Nov 2025). Another tracker shows ₹4,499, which looks like a glitch.",
+  "checked": "2 Dec 2026",
+  "src": "PriceHistory.app tracker (Amazon.in prices; not read on Amazon itself)",
+  "src_url": "https://pricehistoryapp.com/product/soundcore-anker-space-a40-headphones-bluetooth-5-2-noise-cancelling-up-to-98-50-hours-playtime-hi-res-sound-app-customization-wireless-charging",
+  "target": 8800,
+  "cond": "Tracker price at or below ₹8,800",
+  "check": [
+   "web_fetch: src_url",
+   "web_fetch: https://pricehistory.app/p/soundcore-anker-space-a40-wireless-bluetooth-headset-MsZCLB2h"
+  ]
+ },
+ {
+  "id": "toad",
+  "status": "fair",
+  "line": "Fair price. Not at its low.",
+  "price": "₹699 on Flipkart (MRP ₹1,499)",
+  "low": "Lowest seen ₹499 (CheapestInIndia, Tata CLiQ, about 10 months ago)",
+  "checked": "2 Dec 2026",
+  "src": "Flipkart search results, read live 2 Dec 2026",
+  "src_url": "https://www.flipkart.com/portronics-toad-one-wireless-optical-mouse/p/itmc55903d40243f",
+  "target": 550,
+  "cond": "Flipkart price at or below ₹550",
+  "check": [
+   "flipkart (browser): src_url",
+   "web_fetch: https://www.cheapestinindia.com/price-history/portronics-toad-one-bluetooth-mouse-with-24-ghz-and-bt-53-dual-wireless-6-buttons-white--6827540b987300411233d520"
+  ]
+ },
+ {
+  "id": "k11",
+  "status": "fair",
+  "line": "Fair price. Not at its low.",
+  "price": "₹949 on Amazon.in per a price tracker, undated",
+  "low": "Lowest ₹797, average ₹994, highest ₹1,299 (same tracker)",
+  "checked": "2 Dec 2026",
+  "src": "PriceHistory.app tracker (not read on Amazon itself)",
+  "src_url": "https://pricehistoryapp.com/product/portronics-my-buddy-k11-metal-laptop-stand-with-360-rotation-height-angle-adjustable-foldable-design-improves-air-flow-carbon-steel-body-10-kg",
+  "target": 850,
+  "cond": "Tracker price at or below ₹850",
+  "check": [
+   "web_fetch: src_url"
+  ]
+ },
+ {
+  "id": "conch",
+  "status": "fair",
+  "line": "Fair price. Not at its low.",
+  "price": "₹322 on Amazon.in per a tracker, undated. ₹279 at Reliance Digital per WiredNexus.",
+  "low": "Lowest seen ₹236 (PriceHistory.app) or ₹249 (PriceBefore)",
+  "checked": "2 Dec 2026",
+  "src": "Price trackers, undated; not read on a store page",
+  "src_url": "https://pricehistoryapp.com/product/portronics-conch-theta-c-in-ear-type-c-wired-earphones-with-in-line-hd-mic-powerful-audio-14-2mm-driver-unique-earbuds-design-tpe-anti-tangle-wire-007c",
+  "target": 270,
+  "cond": "Tracker price at or below ₹270",
+  "check": [
+   "web_fetch: src_url",
+   "web_fetch: https://www.pricebefore.com/portronics-conch-theta-c-ear-type-p909833.html"
+  ]
+ },
+ {
+  "id": "neck",
+  "status": "unverified",
+  "line": "No price history found. Buy only if you need it now.",
+  "price": "₹2,599 on Amazon.in (upgraded variant), seen 2 Dec 2026 in a page read, not a live store check",
+  "low": "No price history found",
+  "checked": "2 Dec 2026",
+  "src": "Amazon.in listing text",
+  "src_url": "https://www.amazon.in/dp/B09W63KBXQ",
+  "target": 2000,
+  "cond": "A price of ₹2,000 or less, or a confirmed Amazon sale",
+  "check": [
+   "web_fetch: src_url (Amazon is blocked in the browser)"
+  ]
+ },
+ {
+  "id": "tornado",
+  "status": "unverified",
+  "line": "No price history found. Check before buying.",
+  "price": "₹2,399 on Amazon.in and Flipkart (page text); ₹2,499 on Portronics",
+  "low": "₹2,149 on Amazon.in at launch (FoneArena, 7 Jul 2025). No tracker history.",
+  "checked": "2 Dec 2026",
+  "src": "Amazon.in and Flipkart listing text",
+  "src_url": "https://www.flipkart.com/portronics-tornado-high-speed-air-duster-cleaning-computers-cars-home-appliances-dust-extraction-blower/p/itm77bc2f57b8663",
+  "target": 2149,
+  "cond": "Price at or below ₹2,149",
+  "check": [
+   "flipkart (browser): src_url",
+   "web_fetch: https://www.portronics.com/products/tornado"
+  ]
+ },
+ {
+  "id": "bolt",
+  "status": "unverified",
+  "line": "No price history found. Check before buying.",
+  "price": "₹699 on Amazon.in (page text); ₹799 on Portronics, out of stock",
+  "low": "No price history found",
+  "checked": "2 Dec 2026",
+  "src": "Amazon.in and Portronics listing text",
+  "src_url": "https://www.portronics.com/products/eco-glow-bolt",
+  "target": 599,
+  "cond": "Price at or below ₹599 (my pick, not history-based)",
+  "check": [
+   "web_fetch: src_url",
+   "web_fetch: https://www.amazon.in/Portronics-Rechargeable-Magnetic-Aluminium-Emergency/dp/B0GLH3V148"
+  ]
+ },
+ {
+  "id": "nano",
+  "status": "unverified",
+  "line": "No India price captured. Check before buying.",
+  "price": "No live India price captured (Amazon.in listing shows none in a page read)",
+  "low": "Anker US list price $45.99 (anker.com, checked 2 Dec 2026). Not an India price.",
+  "checked": "2 Dec 2026",
+  "src": "Anker US product page",
+  "src_url": "https://www.anker.com/products/a1638-10k-45w-power-bank",
+  "target": 3999,
+  "cond": "An India price at or below ₹3,999 (my pick, not history-based)",
+  "check": [
+   "web_fetch: https://www.amazon.in/Anker-External-10000mAh-Retractable-InstaCord/dp/B0DGGHTJQB",
+   "search Flipkart (browser) for an India listing"
+  ]
+ },
+ {
+  "id": "737",
+  "status": "unverified",
+  "line": "No verified India price. Check before buying.",
+  "price": "₹12,999 at Vijay Sales per PriceRadar, which calls it an illustrative price, not live",
+  "low": "No usable history. One tracker shows ₹32,999, which is not credible.",
+  "checked": "2 Dec 2026",
+  "src": "PriceRadar (not live)",
+  "src_url": "https://priceradar.co.in/product/anker-737-power-bank-powercore-24k",
+  "target": null,
+  "cond": "No target yet. Capture a live India price first.",
+  "check": [
+   "web_fetch: src_url"
+  ]
+ },
+ {
+  "id": "supreme",
+  "status": "unverified",
+  "line": "Investigate first. Price is not the question yet.",
+  "price": "₹14,999 on Zepto (MRP ₹29,990), page text",
+  "low": "No history checked",
+  "checked": "2 Dec 2026",
+  "src": "Zepto listing text",
+  "src_url": "https://www.zeptonow.com/pn/agaro-supreme-cordless-stick-vacuum-cleaner,400w,-25-kpa-suction,3-adjustable-suction-modes,bagless/pvid/11f8b3e1-bb78-450c-b1d2-16e656781cb0",
+  "target": null,
+  "cond": "Not watched until the service-evidence gap is settled",
+  "check": []
+ }
+]

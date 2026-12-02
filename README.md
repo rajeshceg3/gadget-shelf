@@ -11,3 +11,8 @@ Run as a static site. No build or runtime dependencies except Google Fonts. Open
 ## Source and UI qualification
 
 Local Chromium exercised at 320, 390, 820 (reduced motion), and 1280 widths: all photos decode, no horizontal overflow, search/empty/reset, brand filter, evidence disclosure, literal private-note persistence, save/reload/unsave/saved-filter and malformed storage recovery passed. These are software-browser checks, not physical-phone tests. No claims of hands-on product testing by this shelf.
+
+
+## Buy timing and price watch
+
+`watch.json` holds one entry per product: status (wait, fair, unverified), price fact with source and date, recorded low, watch condition, numeric target and where to re-check. The cards read the same facts. Targets marked as picks are decisions, not evidence. Amazon.in cannot be opened in Instinct's browser, so Amazon prices come from trackers or page text and are labelled that way. A product is a good time to buy when a fresh, sourced price meets its condition in `watch.json`.
