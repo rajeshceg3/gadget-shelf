@@ -1,8 +1,8 @@
 # The gadget shelf
 
-A Listening Shelf-style library of eleven useful-product candidates. Brand facts, independent owner reports and hands-on editorial evidence are separated. Agaro Supreme is explicitly an evidence-gap investigation, not an endorsed recommendation.
+A Listening Shelf-style library of twelve useful-product candidates. Brand facts, independent owner reports and hands-on editorial evidence are separated. Agaro Supreme is explicitly an evidence-gap investigation, not an endorsed recommendation.
 
-No checkout, accounts, tracking, public submissions, affiliate links or private purchase data. Saved marks and private notes use localStorage on the current browser only. Research snapshots: 5 November 2026 (first eight) and 2 December 2026 (Glocusent, Anker Nano A1638, CMF 140W additions). No live prices, stock or deal claims. International manufacturer references do not establish Indian availability or warranty.
+No checkout, accounts, tracking, public submissions, affiliate links or private purchase data. Saved marks and private notes use localStorage on the current browser only. Research snapshots: 5 November 2026 (first eight), 2 December 2026 (Glocusent, Anker Nano A1638, CMF 140W additions), and 11 December 2026 (Stuffcool ChargeCube 65). No live prices, stock or deal claims. International manufacturer references do not establish Indian availability or warranty.
 
 Product images originate from each linked manufacturer page and identify the exact model. Names and images remain their respective owners' property. See each card's evidence disclosure for source URLs, dates, model-specific limits and uncertainties.
 
