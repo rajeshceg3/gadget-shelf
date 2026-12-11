@@ -169,5 +169,20 @@
   "target": null,
   "cond": "Not watched until the service-evidence gap is settled",
   "check": []
+ },
+ {
+  "id": "chargecube65",
+  "status": "wait",
+  "line": "Wait. Not a good time to buy.",
+  "price": "₹2,999 at Stuffcool official store",
+  "low": "No verified dated low yet. Earlier tracker values of ₹2,499 (low) and ₹2,899 (current) were undated and are excluded.",
+  "checked": "11 Dec 2026",
+  "src": "Stuffcool official product page, read live 11 Dec 2026",
+  "src_url": "https://www.stuffcool.com/products/chargecube-mini-power-strip-with-65w-type-c-output",
+  "target": null,
+  "cond": "No target until a dated retailer price establishes a real low",
+  "check": [
+   "web_fetch: src_url"
+  ]
  }
 ]
